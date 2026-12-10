@@ -49,6 +49,20 @@ a:hover { text-decoration: underline; }
   font-size: 1.06rem;
 }
 .brand:hover { text-decoration: none; }
+.current-section {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: max(14px, calc((100% - var(--max-width)) / 2));
+  padding: 4px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--accent);
+  font-size: .8rem;
+  font-weight: 650;
+  pointer-events: none;
+}
+
 nav { display: flex; gap: 24px; }
 nav a { color: var(--muted); font-size: .95rem; font-weight: 560; }
 nav a:hover { color: var(--text); text-decoration: none; }
